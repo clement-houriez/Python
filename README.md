@@ -2,7 +2,7 @@
 
 A Python backtesting engine for equity trading strategies. It computes technical
 indicators from scratch, generates rule-based trading signals, simulates
-execution with fees, and stores results in SQLite for analysis and plotting.
+execution including fees, and stores results in SQLite for analysis and plotting.
 
 ## What it does
 
